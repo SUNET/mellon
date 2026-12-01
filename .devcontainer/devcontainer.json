@@ -39,6 +39,6 @@
 			"installDockerBuildx": true
 		}
 	},
-	"postCreateCommand": "make vscode",
+	"postCreateCommand": "make tools-install gh-install",
 	"remoteUser": "vscode"
 }
