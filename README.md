@@ -155,7 +155,8 @@ docker pull docker.sunet.se/iam_vc/mellon:latest
 
 Available tags:
 
-- `latest` — points to the most recent semver release.
+- `latest` — points to the release promoted with `make release-prod`.
+- `dev` — points to the most recent semver release.
 - `vX.Y.Z` — immutable tag for a specific release. Pin to one of these (e.g. in CI or testcontainers) when you need reproducible builds.
 
 ## Development
